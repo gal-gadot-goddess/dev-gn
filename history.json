@@ -867,5 +867,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 34 — Service Mesh (mTLS).html",
+    "title": "Service Mesh mTLS: Stop Snooping In Your Microservices 🔒",
+    "video": "VIZ 34 — Service Mesh (mTLS).mp4",
+    "timestamp": "2026-11-29T17:31:34Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"A7UBbpLbksl1Oe_3h5Gl1go\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "Devopsgen",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
