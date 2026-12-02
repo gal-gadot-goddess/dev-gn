@@ -913,5 +913,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "35-terraform-dependency-graph.html",
+    "title": "Terraform Graph: Build Order vs Destroy Order 🔁",
+    "video": "35-terraform-dependency-graph.mp4",
+    "timestamp": "2026-12-02T06:41:50Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"ACPISa0UK1aeEEOLAhCvDIB\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "Devopsgen",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
