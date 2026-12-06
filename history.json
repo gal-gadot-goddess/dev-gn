@@ -1005,5 +1005,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 18 — ClickOps vs Terraform.html",
+    "title": "ClickOps vs Terraform: Why Drift Wins 🧨",
+    "video": "VIZ 18 — ClickOps vs Terraform.mp4",
+    "timestamp": "2026-12-06T17:44:33Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"ASFoKAamv6z1MNgPofHr5uN\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "Devopsgen",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
