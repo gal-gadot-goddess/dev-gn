@@ -1143,5 +1143,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 10 — Big-Bang Deploy vs Blue-Green.html",
+    "title": "Big-Bang vs Blue-Green: Who Gets the Bug? 🐞",
+    "video": "VIZ 10 — Big-Bang Deploy vs Blue-Green.mp4",
+    "timestamp": "2026-12-13T01:01:11Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"AXGfFTdpguEFGprH5CxOs3x\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "Devopsgen",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
