@@ -1166,5 +1166,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "44-devops-dora-four-key-metrics-deployment-frequency-lead-time-change-failure-rate-mttr-low-vs-elite-performers-animated-reel.html",
+    "title": "DORA Metrics: Elite vs Low Performers 📈",
+    "video": "44-devops-dora-four-key-metrics-deployment-frequency-lead-time-change-failure-rate-mttr-low-vs-elite-performers-animated-reel.mp4",
+    "timestamp": "2026-12-14T00:41:27Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"AK4RDgZs9nhLvUbNLCIFv6E\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "Devopsgen",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
