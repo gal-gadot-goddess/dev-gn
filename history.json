@@ -1212,5 +1212,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 11 — Kubernetes Self-Healing.html",
+    "title": "Kubernetes Self-Healing in Action 🩺",
+    "video": "VIZ 11 — Kubernetes Self-Healing.mp4",
+    "timestamp": "2026-12-16T04:13:52Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"AZ5fzyOrgoLkmcHxqixGaEk\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "Devopsgen",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
