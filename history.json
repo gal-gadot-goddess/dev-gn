@@ -1350,5 +1350,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 29 — Shift-Left Testing.html",
+    "title": "Find Bugs 10,000× Faster: Shift-Left Testing 🔍",
+    "video": "VIZ 29 — Shift-Left Testing.mp4",
+    "timestamp": "2026-12-21T18:45:59Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"AwWms6jbp0iXIFuQbkYrr5G\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "Devopsgen",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
