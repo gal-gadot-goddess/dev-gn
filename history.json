@@ -1465,5 +1465,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 21 — Feature Flags.html",
+    "title": "Feature Flags: Deploy Without Release 🎛️",
+    "video": "VIZ 21 — Feature Flags.mp4",
+    "timestamp": "2026-12-26T15:36:18Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"AybDtX8OyHXsALodMCZG3fY\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "Devopsgen",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
