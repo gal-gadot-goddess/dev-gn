@@ -1557,5 +1557,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 15 — Git Secrets vs Vault.html",
+    "title": "Git Secrets vs Vault: the real risk is history 🔥",
+    "video": "VIZ 15 — Git Secrets vs Vault.mp4",
+    "timestamp": "2026-12-30T16:53:39Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"AHr9bco4mo_FtF9iWz0RZVQ\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "Devopsgen",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
